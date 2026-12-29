@@ -1,0 +1,4 @@
+tank,shift,open,received,issued,measured,tolerance
+East,D1,500,50,100,450,2
+East,N1,440,0,70,365,2
+West,D1,30,0,45,0,1
